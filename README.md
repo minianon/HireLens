@@ -208,4 +208,4 @@ If you’d like to connect, feel free to reach out — [Click here](https://mini
 
 ---
 
-**[Try HireLens](https://hireelens.vercel.app/)** | **[Submit Feedback](https://github.com/TuShArBhArDwA/HireLens/issues)**
+**[Try HireLens](https://lens.minianon.in)** | **[Submit Feedback](https://github.com/TuShArBhArDwA/HireLens/issues)**
