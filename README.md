@@ -14,7 +14,7 @@
   <a href="#tech-stack">Tech Stack</a> •
   <a href="#getting-started">Getting Started</a> •
   <a href="#how-to-use">How to Use</a> •
-  <a href="https://minianonlink.vercel.app/tusharbhardwaj">Connect</a>
+  <a href="https://link.minianon.in/tusharbhardwaj">Connect</a>
 </p>
 
 <p align="center">
@@ -203,7 +203,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Connect with me
 
-If you’d like to connect, feel free to reach out — [Click here](https://minianonlink.vercel.app/tusharbhardwaj)
+If you’d like to connect, feel free to reach out — [Click here](https://link.minianon.in/tusharbhardwaj)
+
+If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
 
 
 ---
