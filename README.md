@@ -5,8 +5,8 @@
 </h1>
 
 <p align="center">
-  <strong>Hire Smarter. Screen Faster.</strong><br/>
-  Automatically rank candidates, surface key strengths & gaps, and generate fit recommendations using an editorial AI-powered interface.
+  <strong>AI-assisted resume review for human reviewers.</strong><br/>
+  Compare resumes against a job description and review AI-generated summaries and suggested fit indicators.
 </p>
 
 <p align="center">
@@ -30,6 +30,8 @@
 
 ## Demo
 
+[Live application](https://lens.minianon.in)
+
 https://github.com/user-attachments/assets/882f23a5-433a-4fb4-8f54-3923c03800f9
 
 
@@ -37,7 +39,7 @@ https://github.com/user-attachments/assets/882f23a5-433a-4fb4-8f54-3923c03800f9
 
 ## What It Does
 
-**HireLens** is a fully automated AI resume screening pipeline. HR teams upload a Job Description + up to 10 resumes and receive:
+**HireLens** is an AI-assisted resume review tool. HR teams upload a Job Description + up to 10 resumes and receive:
 
 | Output | Description |
 |---|---|
@@ -50,7 +52,11 @@ https://github.com/user-attachments/assets/882f23a5-433a-4fb4-8f54-3923c03800f9
 
 ---
 
-## Premium UI/UX Features
+## Responsible use
+
+AI-generated scores and recommendations can be incomplete, inaccurate, or biased. They are for exploratory review only, not automatic hiring, rejection, or eligibility decisions. Human reviewers should independently assess the underlying evidence, and only upload candidate information with appropriate authorization.
+
+## UI/UX Features
 
 - **Mobile First & Adaptive**: Pure vanilla CSS responsiveness that adjusts grid layouts, font sizes, and paddings for a seamless experience on any device.
 - **Sticky Actions**: Important call-to-actions (like the "View Resume" button) are pinned to ensure they are always accessible, even with heavy content.
@@ -113,7 +119,7 @@ HireLens/
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/TuShArBhArDwA/HireLens.git
+git clone https://github.com/minianon/HireLens.git
 cd HireLens
 npm install
 ```
@@ -210,4 +216,4 @@ If my work helps you, you can support it on [GitHub Sponsors](https://github.com
 
 ---
 
-**[Try HireLens](https://lens.minianon.in)** | **[Submit Feedback](https://github.com/TuShArBhArDwA/HireLens/issues)**
+**[Try HireLens](https://lens.minianon.in)** | **[Submit Feedback](https://github.com/minianon/HireLens/issues)**
