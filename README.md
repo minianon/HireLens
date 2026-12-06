@@ -30,7 +30,7 @@
 
 ## Demo
 
-[Live application](https://lens.minianon.in)
+[Live application](https://lens.minianon.in) · [Project overview](https://minianon.in/projects/hirelens)
 
 https://github.com/user-attachments/assets/882f23a5-433a-4fb4-8f54-3923c03800f9
 
