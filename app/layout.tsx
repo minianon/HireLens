@@ -17,9 +17,12 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: 'HireLens – AI Resume Screening',
-  description:
-    'Automatically rank candidates, surface strengths and gaps, and generate fit recommendations using AI.',
+  metadataBase: new URL('https://lens.minianon.in'),
+  title: 'HireLens | AI-assisted Resume Screening & Candidate Review',
+  description: 'Review candidate resumes against job descriptions with AI-assisted scoring, strengths and gaps. HireLens supports human recruiters in organizing candidate comparisons.',
+  authors: [{ name: 'Tushar Bhardwaj', url: 'https://minianon.in/' }],
+  openGraph: { title: 'HireLens | AI-assisted Resume Screening & Candidate Review', description: 'Review candidate resumes against job descriptions with AI-assisted scoring, strengths and gaps. HireLens supports human recruiters in organizing candidate comparisons.', url: 'https://lens.minianon.in/', type: 'website' },
+  twitter: { card: 'summary', title: 'HireLens | AI-assisted Resume Screening & Candidate Review', description: 'Review candidate resumes against job descriptions with AI-assisted scoring, strengths and gaps. HireLens supports human recruiters in organizing candidate comparisons.', creator: '@minianondev' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
